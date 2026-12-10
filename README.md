@@ -1,9 +1,7 @@
 <h2 align="center">Jeman Kalita</h2>
 
 <p align="center">
-  <a href="https://jeman.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=520&lines=Software+engineer;AI+agents+and+developer+tools;Competitive+programmer" alt="Software engineer · AI agents and developer tools · Competitive programmer"/>
-  </a>
+  Software engineer · AI agents and developer tools
 </p>
 
 <p align="center">
@@ -19,24 +17,14 @@ I build AI agents, developer tools and products people use every day. I started 
 
 ### Experience
 
-<details open>
-<summary><b>Software Engineer Intern</b> · Stealth startup (backed by Accel), New York · <i>Jun – Aug 2026</i></summary>
-<br/>
-
+**Software Engineer Intern** · Stealth startup (backed by Accel), New York · *Jun – Aug 2026*
 - Built tools for AI agents, including experiment summarization, schema inference and permalink generation
 - Built automated Sentry and Datadog alert resolution so agents could investigate alerts and suggest or apply fixes
 - Tuned monitors and alert configuration to cut noisy alerts
 - Improved integration reliability and error handling, added CI and end-to-end tests, and built internal support tooling
 
-</details>
-
-<details>
-<summary><b>Discovery Days Participant</b> · Susquehanna International Group (SIG), Pennsylvania · <i>May 2026</i></summary>
-<br/>
-
-- Selected for SIG's program on quantitative trading and market making, focused on probability, decision-making and market dynamics
-
-</details>
+**Discovery Days Participant** · Susquehanna International Group (SIG), Pennsylvania · *May 2026*
+- Selected for SIG's program on quantitative trading and market making
 
 ### Projects
 
@@ -94,61 +82,19 @@ I build AI agents, developer tools and products people use every day. I started 
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,bun,graphql" alt="Node.js, Express, Bun, GraphQL"/> |
 | **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis"/> |
 | **DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,git,vercel" alt="Docker, Kubernetes, GitHub Actions, Linux, Git, Vercel"/> |
-| **Testing** | <img src="https://skillicons.dev/icons?i=vitest" alt="Vitest"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="40" alt="Playwright"/> |
-
-<details>
-<summary><b>AI and agents</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/AI_Agents-0d1117?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents"/>
-<img src="https://img.shields.io/badge/MCP-0d1117?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-30363d?style=for-the-badge" alt="Prompt Engineering"/>
-
-</details>
-
-<details>
-<summary><b>Observability and reliability</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry"/>
-<img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog"/>
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
-<img src="https://img.shields.io/badge/E2E_Testing-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="E2E Testing"/>
-
-</details>
-
-<details>
-<summary><b>Systems and data science</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/System_Design-30363d?style=for-the-badge" alt="System Design"/>
-<img src="https://img.shields.io/badge/Distributed_Systems-30363d?style=for-the-badge" alt="Distributed Systems"/>
-<img src="https://img.shields.io/badge/Microservices-30363d?style=for-the-badge" alt="Microservices"/>
-<img src="https://img.shields.io/badge/WebSockets-30363d?style=for-the-badge" alt="WebSockets"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
-
-</details>
-
-<details>
-<summary><b>Hardware</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=arduino" alt="Arduino"/>
-<img src="https://img.shields.io/badge/Betaflight_FPV_Drones-0d1117?style=for-the-badge" alt="Betaflight FPV drones"/>
-
-</details>
-
-<sub>Click a category to expand it.</sub>
+| **Testing** | <img src="https://skillicons.dev/icons?i=vitest" alt="Vitest"/> |
+| **AI and agents** | <img src="https://img.shields.io/badge/AI_Agents-0d1117?style=flat-square&logo=probot&logoColor=white" alt="AI Agents"/> <img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=anthropic&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"/> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/> |
+| **Observability** | <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry"/> <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog"/> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/> |
+| **Data science** | <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/> |
+| **Systems** | System design · Distributed systems · Microservices · REST · WebSockets |
+| **Hardware** | <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/> <img src="https://img.shields.io/badge/Betaflight_FPV-0d1117?style=flat-square" alt="Betaflight FPV"/> |
 
 ### GitHub
 
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=jemankalita&show_icons=true&hide_border=true&theme=github_dark&hide_title=true&count_private=true" alt="GitHub stats"/>
-  <img height="150" src="https://streak-stats.demolab.com?user=jemankalita&hide_border=true&theme=github-dark-blue" alt="GitHub streak"/>
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=jemankalita&hide_border=true&theme=github-dark-blue" alt="GitHub streak"/>
 </p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jemankalita&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/2f81f7/jemankalita" alt="Contribution chart"/>
+</p>
