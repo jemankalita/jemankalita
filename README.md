@@ -94,7 +94,7 @@ I build AI agents, developer tools and products people use every day. I started 
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,bun,graphql" alt="Node.js, Express, Bun, GraphQL"/> |
 | **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis"/> |
 | **DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,git,vercel" alt="Docker, Kubernetes, GitHub Actions, Linux, Git, Vercel"/> |
-| **Testing** | <img src="https://skillicons.dev/icons?i=vitest,jest" alt="Vitest, Jest"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="40" alt="Playwright"/> |
+| **Testing** | <img src="https://skillicons.dev/icons?i=vitest" alt="Vitest"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="40" alt="Playwright"/> |
 
 <details>
 <summary><b>AI and agents</b></summary>
