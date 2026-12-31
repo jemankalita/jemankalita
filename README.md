@@ -14,7 +14,7 @@
 
 ---
 
-I build AI agents, developer tools and products people use every day. I started with Arduino and FPV drones at 13 and still approach software the same way: from first principles.
+I build AI agents, developer tools and products people use every day. I started with Arduino and FPV drones at 10 and still approach software the same way: from first principles.
 
 ### Experience
 
