@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jeman.vercel.app"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Website"/></a>
+  <a href="https://jemankalita.com"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/jemankalita/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/jemxnn"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
   <a href="mailto:jemankalita@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -33,10 +33,10 @@ I build AI agents, developer tools and products people use every day. I started 
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/jemankalita/C0RTEX">C0RTEX</a></b><br/>
-      <sub>AI security agent that maps a codebase's attack surface, traces vulnerable paths, explains their impact and proposes patches that are re-checked in a sandbox.</sub><br/><br/>
+      <sub>A firewall for AI coding agents. Blocks invented, typosquatted and malicious packages before install, and scans MCP servers, skills and hooks for prompt injection. Blocked 372/372 bad packages with 0/370 false blocks in a retrospective test.</sub><br/><br/>
       <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/jemankalita/opurnos">Opurnos</a></b><br/>
